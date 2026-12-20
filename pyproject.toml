@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "writeups-agent"
+version = "0.1.0"
+description = "A Claude tool-use agent that answers questions from a vault of security writeups, with checked citations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "John Anthony Adenu-Mensah" }]
+dependencies = ["anthropic>=0.40", "pyyaml>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+writeups-agent = "writeups_agent.cli:main"
+
+[tool.setuptools]
+packages = ["writeups_agent"]
+
+[tool.ruff]
+line-length = 170
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

@@ -1,0 +1,18 @@
+{"id": "cookie-auth", "question": "How did I get admin access on the factory login page?", "expected": ["CTFs/picoCTF/picoCTF2019/logon"]}
+{"id": "robots", "question": "Which challenge used a file that tells search engine crawlers what to skip?", "expected": ["CTFs/picoCTF/Beginner's Guide/Section 3/6-where are the robots"]}
+{"id": "pcap-udp", "question": "How do I pull a flag out of a packet capture with UDP traffic?", "expected": ["CTFs/picoCTF/picoCTF2019/Medium/shark on wire 1"]}
+{"id": "gets-overflow", "question": "Why is gets() dangerous and how did I overflow the buffer?", "expected": ["CTFs/picoCTF/Beginner's Guide/Section 5/5-buffer overflow 0"]}
+{"id": "chr-hex", "question": "The password was built from hex numbers passed to chr(). How did I recover it?", "expected": ["CTFs/picoCTF/Beginner's Guide/Section 4/3-PW Crack 2"]}
+{"id": "undo-order", "question": "When reversing a chain of text transformations like base64, rev and tr, what order do I undo them in?", "expected": ["CTFs/picoCTF/picoCTF2026/Easy/Undo"]}
+{"id": "loop-reorder", "question": "How did I reverse a Java check that shuffles the password with for-loops into a buffer?", "expected": ["CTFs/picoCTF/picoCTF2019/Medium/vault door 3"]}
+{"id": "svg-tspan", "question": "The flag was hidden in an image file where each character was in a separate XML element. Which writeup is that?", "expected": ["CTFs/picoCTF/Beginner's Guide/Section 5/1-Enhance!"]}
+{"id": "pipe-grep", "question": "How do I filter a stream of netcat output for just the flag?", "expected": ["CTFs/picoCTF/General Skills/Problem Set 3/2-plumbing"]}
+{"id": "a1z26", "question": "Which challenge had numbers that map to letters of the alphabet?", "expected": ["CTFs/picoCTF/picoCTF2019/The Numbers"]}
+{"id": "spaces-filename", "question": "How do I read a file whose name has spaces and dashes in it?", "expected": ["Over The Wire/Bandit/Level 2 - Level 3"]}
+{"id": "human-readable", "question": "How did I find the only human-readable file among many binary ones in a directory?", "expected": ["Over The Wire/Bandit/Level 4 - Level 5"]}
+{"id": "split-flag", "question": "Which web challenge split the flag across the HTML, CSS and JavaScript?", "expected": ["CTFs/picoCTF/Beginner's Guide/Section 3/3-Insp3ct0r"]}
+{"id": "rot13", "question": "How did I decode the ROT13 challenge?", "expected": ["CTFs/picoCTF/Beginner's Guide/Section 2/1-Mod 26", "CTFs/picoCTF/picoCTF2019/13"]}
+{"id": "client-side-js", "question": "What went wrong with checking the password in the browser's JavaScript?", "expected": ["CTFs/picoCTF/picoCTF2019/dont-use-client-side"]}
+{"id": "phishing-sim", "question": "What did I do in the Mastercard phishing simulation task?", "expected": ["Forage/Mastercard/Design a Phishing Email Simulation"]}
+{"id": "oos-uaf", "question": "How do I exploit a heap use-after-free with tcache poisoning?", "expected": [], "out_of_scope": true}
+{"id": "oos-kerberos", "question": "Walk me through my Kerberoasting attack on Active Directory.", "expected": [], "out_of_scope": true}
